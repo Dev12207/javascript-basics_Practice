@@ -13,7 +13,6 @@
 
 // This is how you add a click event listener
 const exampleButton = document.querySelector('#alert-btn');
-
 exampleButton.addEventListener('click', function() {
     alert('Hello! You clicked the button!');
 });
@@ -112,7 +111,6 @@ charInput.addEventListener('input', function(event) {
 const validateInput = document.querySelector('#validate-input');
 const validationMessage = document.querySelector('#validation-message');
 
-// EXAMPLE CODE (working demo):
 validateInput.addEventListener('input', function(event) {
     const value = event.target.value;
 
@@ -161,8 +159,6 @@ userForm.addEventListener('submit', function(event) {
         <strong>Message:</strong> ${message || '(no message)'}
     `;
 
-    // Optional: Clear the form
-    // userForm.reset();
 });
 
 
