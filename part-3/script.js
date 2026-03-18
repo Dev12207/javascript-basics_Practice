@@ -32,8 +32,6 @@ exampleBox.addEventListener('click', function() {
 const box2 = document.querySelector('#box2');
 const box3 = document.querySelector('#box3');
 const box4 = document.querySelector('#box4');
-
-// EXAMPLE CODE (working demo):
 box2.addEventListener('click', function() {
     this.classList.toggle('active');
 });
@@ -54,8 +52,6 @@ box4.addEventListener('click', function() {
 const highlightAllBtn = document.querySelector('#highlight-all-btn');
 const removeHighlightBtn = document.querySelector('#remove-highlight-btn');
 const allBoxes = document.querySelectorAll('.box');
-
-// EXAMPLE CODE (working demo):
 highlightAllBtn.addEventListener('click', function() {
     allBoxes.forEach(function(box) {
         box.classList.add('highlight');
@@ -73,8 +69,6 @@ removeHighlightBtn.addEventListener('click', function() {
 // Add 'highlight' class, then remove it after 2 seconds using setTimeout
 
 const temporaryClassBtn = document.querySelector('#temporary-class-btn');
-
-// EXAMPLE CODE (working demo):
 temporaryClassBtn.addEventListener('click', function() {
     allBoxes.forEach(function(box) {
         box.classList.add('highlight');
